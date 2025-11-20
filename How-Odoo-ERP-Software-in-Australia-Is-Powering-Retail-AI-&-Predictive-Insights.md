@@ -12,7 +12,7 @@ The platform strengthens decision-making through clean data, seamless automation
 
 Modern retail runs on speed, accuracy, and anticipation of demand. Predictive models inside Odoo ERP software in Australia empower retailers to respond to shifting customer patterns, seasonal trends, and market movements with precision. 
 When companies use AI-powered insights and trend analysis, they avoid overstocking, eliminate revenue leakage, and optimise purchasing decisions at the right moment.
-![alt](url)
+
 ## Why AI and Predictive Analytics Matter Today?
 Businesses cannot afford slow manual reporting or delayed insights. Retail operations now depend on systems that forecast outcomes faster than competitors. 
 
